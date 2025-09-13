@@ -1,0 +1,302 @@
+{
+  "mod_elements": [
+    {
+      "name": "WhiteTile",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "white_tile",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/puzzlemod/block/WhiteTileBlock.java",
+          "src/main/resources/assets/puzzle_mod/models/item/white_tile.json",
+          "src/main/resources/assets/puzzle_mod/blockstates/white_tile.json",
+          "src/main/resources/assets/puzzle_mod/models/block/white_tile.json",
+          "src/main/resources/data/puzzle_mod/loot_table/blocks/white_tile.json"
+        ]
+      }
+    },
+    {
+      "name": "ArrowTile",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "arrow_tile",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/puzzle_mod/models/block/arrow_tile.json",
+          "src/main/resources/data/puzzle_mod/loot_table/blocks/arrow_tile.json",
+          "src/main/resources/assets/puzzle_mod/models/item/arrow_tile.json",
+          "src/main/java/net/mcreator/puzzlemod/block/ArrowTileBlock.java",
+          "src/main/resources/assets/puzzle_mod/blockstates/arrow_tile.json"
+        ]
+      }
+    },
+    {
+      "name": "Tiles",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tiles",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "PhaseTile",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "phase_tile",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/puzzle_mod/loot_table/blocks/phase_tile.json",
+          "src/main/resources/assets/puzzle_mod/models/block/phase_tile.json",
+          "src/main/java/net/mcreator/puzzlemod/block/PhaseTileBlock.java",
+          "src/main/resources/assets/puzzle_mod/blockstates/phase_tile.json",
+          "src/main/resources/assets/puzzle_mod/models/item/phase_tile.json"
+        ]
+      }
+    },
+    {
+      "name": "Itemgui",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "itemgui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/puzzlemod/world/inventory/ItemguiMenu.java",
+          "src/main/java/net/mcreator/puzzlemod/client/gui/ItemguiScreen.java"
+        ]
+      }
+    },
+    {
+      "name": "Tilechest",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tilechest",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/puzzle_mod/models/item/tilechest.json",
+          "src/main/java/net/mcreator/puzzlemod/block/entity/TilechestBlockEntity.java",
+          "src/main/resources/assets/puzzle_mod/blockstates/tilechest.json",
+          "src/main/resources/assets/puzzle_mod/models/block/tilechest.json",
+          "src/main/java/net/mcreator/puzzlemod/block/TilechestBlock.java",
+          "src/main/resources/data/puzzle_mod/loot_table/blocks/tilechest.json"
+        ]
+      }
+    },
+    {
+      "name": "ButtonBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "button_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/puzzlemod/block/ButtonBlockBlock.java",
+          "src/main/resources/data/puzzle_mod/loot_table/blocks/button_block.json",
+          "src/main/resources/assets/puzzle_mod/models/block/button_block.json",
+          "src/main/resources/assets/puzzle_mod/models/item/button_block.json",
+          "src/main/resources/assets/puzzle_mod/blockstates/button_block.json"
+        ]
+      }
+    },
+    {
+      "name": "ReItemguig",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "re_itemguig",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/puzzlemod/world/inventory/ReItemguigMenu.java",
+          "src/main/java/net/mcreator/puzzlemod/client/gui/ReItemguigScreen.java"
+        ]
+      }
+    },
+    {
+      "name": "RegTilechest",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reg_tilechest",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/puzzle_mod/models/block/reg_tilechest.json",
+          "src/main/resources/assets/puzzle_mod/blockstates/reg_tilechest.json",
+          "src/main/java/net/mcreator/puzzlemod/block/entity/RegTilechestBlockEntity.java",
+          "src/main/java/net/mcreator/puzzlemod/block/RegTilechestBlock.java",
+          "src/main/resources/data/puzzle_mod/loot_table/blocks/reg_tilechest.json",
+          "src/main/resources/assets/puzzle_mod/models/item/reg_tilechest.json"
+        ]
+      }
+    },
+    {
+      "name": "SmallTile",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "small_tile",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/puzzle_mod/loot_table/blocks/small_tile.json",
+          "src/main/resources/assets/puzzle_mod/models/block/small_tile.json",
+          "src/main/resources/assets/puzzle_mod/models/item/small_tile.json",
+          "src/main/resources/assets/puzzle_mod/blockstates/small_tile.json",
+          "src/main/java/net/mcreator/puzzlemod/block/SmallTileBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "SmallerTile",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "smaller_tile",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/puzzle_mod/loot_table/blocks/smaller_tile.json",
+          "src/main/resources/assets/puzzle_mod/models/item/smaller_tile.json",
+          "src/main/resources/assets/puzzle_mod/blockstates/smaller_tile.json",
+          "src/main/resources/assets/puzzle_mod/models/block/smaller_tile.json",
+          "src/main/java/net/mcreator/puzzlemod/block/SmallerTileBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "Tile",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tile",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/puzzle_mod/loot_table/blocks/tile.json",
+          "src/main/resources/assets/puzzle_mod/models/block/tile.json",
+          "src/main/resources/assets/puzzle_mod/models/item/tile.json",
+          "src/main/resources/assets/puzzle_mod/blockstates/tile.json",
+          "src/main/java/net/mcreator/puzzlemod/block/TileBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "EscapeOnKeyPressed",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "escape_on_key_pressed",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/puzzlemod/procedures/EscapeOnKeyPressedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Escape",
+      "type": "keybind",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "escape",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/puzzlemod/network/EscapeMessage.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [
+    {
+      "name": "welcome",
+      "files": [
+        "fakeyou_xx2hz4mqt6zgx6fgmxgetn9bjnv8f7d9"
+      ],
+      "category": "neutral",
+      "subtitle": "glados"
+    },
+    {
+      "name": "tallroom",
+      "files": [
+        "fakeyou_bhp34pdzs1gxt9fm8sgwhadzvr9akez7"
+      ],
+      "category": "neutral",
+      "subtitle": "glados"
+    },
+    {
+      "name": "confuse",
+      "files": [
+        "fakeyou_96cm796twxg1n47tpmw91xgpqempzmsg"
+      ],
+      "category": "neutral",
+      "subtitle": "glados"
+    }
+  ],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "block.puzzle_mod.white_tile": "Tile White",
+      "block.puzzle_mod.arrow_tile": "Tile Arrow",
+      "item_group.puzzle_mod.tiles": "Tiles",
+      "block.puzzle_mod.phase_tile": "Tile Phase",
+      "block.puzzle_mod.tilechest": "Special Chest Tile",
+      "gui.puzzle_mod.itemgui.label_special_item": "Special item",
+      "block.puzzle_mod.button_block": "Button Tile",
+      "gui.puzzle_mod.re_itemguig.label_special_item": "Special item",
+      "block.puzzle_mod.reg_tilechest": "Chest Tile",
+      "block.puzzle_mod.small_tile": "Tile",
+      "block.puzzle_mod.smaller_tile": "Tile",
+      "block.puzzle_mod.tile": "Tile",
+      "key.puzzle_mod.escape": "Escape",
+      "subtitles.tallroom": "glados",
+      "subtitles.welcome": "glados",
+      "subtitles.confuse": "glados"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/puzzlemod/PuzzleModMod.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/puzzlemod/init/PuzzleModModTabs.java",
+      "src/main/java/net/mcreator/puzzlemod/init/PuzzleModModSounds.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/assets/puzzle_mod/sounds.json",
+      "src/main/java/net/mcreator/puzzlemod/init/PuzzleModModMenus.java",
+      "src/main/java/net/mcreator/puzzlemod/init/PuzzleModModScreens.java",
+      "src/main/java/net/mcreator/puzzlemod/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/puzzlemod/init/PuzzleModModKeyMappings.java",
+      "src/main/java/net/mcreator/puzzlemod/init/PuzzleModModBlocks.java",
+      "src/main/java/net/mcreator/puzzlemod/init/PuzzleModModBlockEntities.java",
+      "src/main/java/net/mcreator/puzzlemod/init/PuzzleModModItems.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "puzzle_mod",
+    "modName": "puzzle mod",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "net.mcreator.puzzlemod"
+  },
+  "mcreatorVersion": 202500333716
+}
